@@ -1,0 +1,15 @@
+{
+  "short_name": "AguaGuárico",
+  "name": "Sistema de Gestión de Agua - Guárico",
+  "icons": [
+    {
+      "src": "logo-agua-guarico.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#005B99",
+  "background_color": "#ffffff"
+}
